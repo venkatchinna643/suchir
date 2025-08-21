@@ -132,7 +132,7 @@ export function AttendanceCard() {
 
         <Button
           onClick={handlePunch}
-          disabled={isProcessing || isPunchedOut}
+          disabled={isProcessing || !!isPunchedOut}
           className="w-full"
           variant={isPunchedIn ? "destructive" : "default"}
         >
